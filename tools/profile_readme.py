@@ -26,20 +26,29 @@ L = dict(
     mail="mailto:voidmain443@gmail.com",
     gh="https://github.com/voidmain443",
     site="https://www.voidmain443.com/",
-    rethink="https://voidmain443.github.io/github_blog_engine/",
-    rethink_post="https://voidmain443.github.io/github_blog_engine/posts/2026-09-yield-curve/index.html",
+    rethink="https://blog.voidmain443.com/",
+    rethink_post="https://blog.voidmain443.com/",
     awesome="https://github.com/voidmain443/awesome-economic",
 )
 
 # ---------------------------------------------------------------- blog (top card; the engine itself is private)
 BLOG = dict(
-    name="Rethink", tagline="숫자로 재고, 역사에 놓고, 다시 생각한다.",
-    desc="경제학과 세상을 잇는 글을 써 보는 시도입니다. 현안을 데이터로 읽고, 역사와 경제학의 눈으로 다시 생각해 봅니다.",
+    name="Rethink", tagline="지금의 경제를 자료와 역사로 다시 읽는다.",
+    desc="경제학과 세상을 잇는 글을 써 보는 시도입니다. 현안을 공개 자료로 직접 계산하고, 경제학의 분석 틀과 지난 사례에 비추어 다시 읽습니다. 글이 다룬 개념 · 자료 · 문헌은 생각의 지도로 이어 둡니다.",
     img="img/shots/rethink-card.jpg",
 )
 
 # ---------------------------------------------------------------- projects (public material only)
 PROJ = [
+    dict(gif="img/shots/moniac.gif", url="https://voidmain443.github.io/moniac/",
+         title="moniac", ko="경제학자를 위한 시스템 다이내믹스 · Python 패키지",
+         desc="재고와 흐름, 피드백 고리로 경제를 모형화하는 파이썬 패키지. 모형은 파이썬 코드이고, 실행 결과는 pandas 표, 사고실험은 한 줄짜리 NumPy 앙상블로 돌아간다. 모형은 그대로 읽히는 SD-Markdown 문서로 저장되고, 내 컴퓨터의 스튜디오에서 슬라이더와 재생기로 움직임을 본다. FRED · 세계은행 · 한국은행 ECOS · KOSIS 연결, 출판된 경제 모형 11개, 영어 · 한국어 문서. 알파판.",
+         links=[("문서", "https://voidmain443.github.io/moniac/"),
+                ("시작하기", "https://voidmain443.github.io/moniac/getting-started/"),
+                ("모형 라이브러리", "https://voidmain443.github.io/moniac/library/"),
+                ("PyPI", "https://pypi.org/project/moniac/"),
+                ("GitHub", "https://github.com/voidmain443/moniac")],
+         tech=[("PyPI 0.1.0", "pypi", "3775A9"), ("NumPy · pandas", "numpy", "013243"), ("MIT", None, "2ea44f")]),
     dict(gif="img/shots/crosssection.gif", url="https://voidmain443.github.io/Frontier_economics_BA/",
          title="단면 · Cross-Section", ko="교과서의 경제 그래프는 고차원 구조의 단면이다",
          desc="경제학 학부 과정을 개념 그래프 위에서 다시 설계하고, 그 설계를 공간으로 보여 주는 런칭 사이트. 1부 고전 교재는 주체와 시장이 하나씩 더해지는 8단계 · 그림 30개이고, 페이지를 공간으로 접으면 각 그림이 고정해 둔 축이 제자리에서 솟는다(WebGPU).",
@@ -61,7 +70,7 @@ PROJ = [
                 ("EVM 계산기", "https://voidmain443.github.io/project_consulting_with_gh/lab14-evm.html"),
                 ("프로세스 지도", "https://voidmain443.github.io/project_consulting_with_gh/lab21-process-mining.html")],
          tech=[("GitHub CLI", "github", "181717"), ("PM4Py", "python", "3776AB"), ("GitHub Pages", "githubpages", "222222")]),
-    dict(gif="img/shots/inequality.gif", url="https://voidmain443.github.io/inequality-atlas/",
+    dict(gif="img/shots/inequality.jpg", url="https://voidmain443.github.io/inequality-atlas/",
          title="Inequality Atlas", ko="같은 지니계수를 가진 두 나라는 정말 비슷하게 불평등할까",
          desc="20개국 · 1980–2024 · 7개 데이터베이스. 회전하는 지구본에서 나라를 고르면 본문의 차트가 따라 바뀌는 장편 데이터 스토리. 정의가 다른 시계열은 잇지 않고, 추정된 해는 추정이라 적고, 비교 가능성 자체를 분석 대상으로 삼는다. 한국어 · 영어.",
          links=[("지구본", "https://voidmain443.github.io/inequality-atlas/"),
@@ -73,14 +82,14 @@ PROJ = [
          links=[("본문", "https://voidmain443.github.io/production-atlas/"),
                 ("논문 아틀라스", "https://voidmain443.github.io/production-atlas/atlas.html")],
          tech=[("Three.js", "threedotjs", "000000"), ("D3", "d3", "F9A03C"), ("KaTeX", None, "1a4f7a")]),
+]
+PROJ_EARLIER = [  # keeps a thumbnail row below the cards; move a card here when the grid passes six
     dict(gif="img/shots/ftm.jpg", url="https://voidmain443.github.io/follow_the_metrics_for_PM/",
          title="Follow the Metrics for PM", ko="숫자를 읽고, 다음 결정을 설명하는 힘",
          desc="지표의 역사와 측정 방법을 제품의 판단으로 잇는 인터랙티브 교재. 본문 24장과 장별 연습문제 해설, 65개 지표 · 측정 방법 요약집. 분모 · 시간 · 비용 · 비교 조건을 바꿔 가며 직접 계산해 본다.",
          links=[("첫 장", "https://voidmain443.github.io/follow_the_metrics_for_PM/read/01/"),
-                ("지표 사전", "https://voidmain443.github.io/follow_the_metrics_for_PM/materials/")],
+                ("지표 요약집", "https://voidmain443.github.io/follow_the_metrics_for_PM/chapters/metrics-handbook.html")],
          tech=[("Astro", "astro", "BC52EE"), ("TypeScript", "typescript", "3178C6"), ("GitHub Pages", "githubpages", "222222")]),
-]
-PROJ_EARLIER = [  # keeps a thumbnail row below the cards; move a card here when the grid passes six
     dict(gif="img/shots/econmap.jpg", url="https://voidmain443.github.io/econometrics-map/",
          title="Econometrics Archive", ko="교과서 뒤의 논문들",
          desc="교과서의 모든 방법은 논문에서 왔다. 10권 · 189장을 그 뒤의 논문 298편과 793개 링크로 잇고, 11개 계보 띠 위에 200년의 지도로 그렸다. 정본 논문 48편은 금테.",
@@ -121,9 +130,9 @@ BOOKS = [
     dict(dept="MATH", code="MATH 150", cover="proof", shot="proof", url="https://voidmain443.github.io/pre_book_of_proof/intro.html",
          ko="차근히 시작하는 증명법", en="Where Proof Begins", shape="90 weeks · 3 stages", status="pub",
          line="logic, sets, induction and the standard strategies, worked slowly enough that a first proof course stops being a wall: Hammack, then Solow, then Chartrand."),
-    dict(dept="MATH", code="MATH 101", cover="calculus", shot="calculus", url="https://voidmain443.github.io/Calculus_apostol_jupyterbook/intro.html",
-         ko="미적분학 79회", en="Calculus, after Apostol", shape="79 sessions · 6 parts", status="wip",
-         line="integration before differentiation, aimed the whole way at ∫<sub>Ω</sub> dω = ∫<sub>∂Ω</sub> ω."),
+    dict(dept="MATH", code="MATH 101", cover="calculus", shot="calculus", url="https://voidmain443.github.io/Calculus_apostol_jupyterbook/",
+         ko="역사와 함께 커가는 미적분학", en="Calculus, growing with its history", shape="82 rooms · 6 parts · 5th century BC → 1931", status="pub",
+         line="Apostol's order, integration before differentiation, retold as 82 exhibition rooms from the fifth century BC to 1931: solve each idea by hand, check it on screen, and read it where it was born; aimed the whole way at ∫<sub>Ω</sub> dω = ∫<sub>∂Ω</sub> ω."),
     dict(dept="MATH", code="MATH 110", cover="linalg", shot="linalg", url="https://voidmain443.github.io/linear_algebra_gilbert/",
          ko="선형대수 — 서술과 파이썬 구현", en="Linear Algebra, 18.06 rebuilt", shape="34 lectures · 9 acts", status="pub",
          line="each lecture split into a written argument and a NumPy notebook, with a fixed colour convention for domain, codomain, error and subspace."),
@@ -139,9 +148,12 @@ BOOKS = [
     dict(dept="ECON", code="ECON 510", cover="eqdiary", shot="eqdiary-w04", url="https://voidmain443.github.io/Equation_diary/",
          ko="식 일기", en="Understanding World on Equation", shape="24 weeks · 3 parts", status="wip",
          line="a math camp on reading, not solving: what each symbol names, which assumption each line leans on, where undergraduate and graduate readings part ways."),
-    dict(dept="ECON", code="ECON 640", cover=None, shot=None, url="https://voidmain443.github.io/FRM_STUDY_NOTE/",
-         ko="FRM 교안 · 밑바닥부터 조립하는 금융 리스크 관리", en="Financial Risk, assembled from scratch", shape="73 sessions · 5 semesters · 3 final, 38 drafted", status="wip",
-         line="build every tool by hand first, then check it against libraries, closed forms and the regulation, then break it on purpose; real data snapshots from EODHD, pinned for reproducibility."),
+    dict(dept="ECON", code="ECON 640", cover="frmrisk", shot=None, url="https://voidmain443.github.io/FRM_STUDY_NOTE/",
+         ko="잃을 수 있는 돈을 미리 가늠하는 법", en="Financial Risk, assembled from scratch (FRM)", shape="73 sessions · 190 lectures · all drafted, 3 final", status="wip",
+         line="build every risk tool by hand first, check it against libraries, closed forms and the regulation, then break it on purpose; each tool is tried in a world whose answers are known before it meets real market records and past crises."),
+    dict(dept="ECON", code="ECON 650", cover=None, shot=None, url=None,
+         ko="CFA 교안", en="Investment Analysis, Levels I–III", shape="3 levels · 6 semesters · 144 sessions · 1,476 CBT items", status="wip",
+         line="the official CFA learning outcomes studied against real market and company data: every session has a reading, a notebook with its outputs, exam links and a judgment task, with a Level I CBT and mock exams; local-only, because it carries vendor data."),
     dict(dept="MATH", code="MATH 330", cover="mathstat", shot=None, url="https://voidmain443.github.io/mathematical_statistics/",
          ko="수리통계학 × 통계학의 역사", en="Mathematical Statistics, with its history", shape="16 sessions · 790 pages · 675 exercises · 547 workbook items", status="pub",
          line="qualifying-exam mathematical statistics in sixteen sessions, each starting from the historical problem the theorem was built to solve; 116 core theorems proved step by step with a reason on every line, re-implemented in numpy against scipy, then rewritten by hand in the workbook; three 180-minute mock quals."),
@@ -163,6 +175,9 @@ BOOKS = [
     dict(dept="AI", code="AI 200", cover=None, shot=None, url="https://github.com/voidmain443/8week_AI_with_GeminiAPI",
          ko="8주 생성형 AI 집중 과정", en="Generative AI, local edition", shape="8 weeks · Gemini API", status="pub",
          line="Google × Kaggle's intensives redesigned as eight Thursday sessions: prompting, embeddings, RAG, function calling, agents, fine-tuning, MLOps."),
+    dict(dept="AI", code="AI 420", cover=None, shot=None, url=None,
+         ko="온톨로지 · 지식 표현과 추론 · 지식그래프", en="Ontology, KRR and Knowledge Graphs", shape="4 semesters · 60 chapters · designed, pilot chapter", status="wip",
+         line="a four-semester KRR course as 60 lab chapters, from description-logic reasoning and logic programming to knowledge-graph embeddings and LLMs bound to formal logic; every engine the reader writes is tested against real reasoners such as HermiT, clingo, Soufflé and PyKEEN."),
     dict(dept="DEV", code="DEV 100", cover=None, shot=None, url=None,
          ko="Mini-Bloomberg로 배우는 Python for Engineering", en="Python for Engineering", shape="20 weeks · 18 projects", status="wip",
          line="every week's deliverable accumulates into one library, so the history of the codebase is the curriculum."),
@@ -180,16 +195,16 @@ BOOKS = [
          line="one order request followed from a browser in Seoul to PostgreSQL in Oregon and back, on a 3D poster that fills in one station at a time, with a failure simulator."),
 ]
 PLANNED = {
-    "MATH": "MATH 120 확률통계 · MATH 201 해석학 (◐) · MATH 210 미분방정식 · MATH 220 다변수해석 · MATH 230 이산·조합론 · MATH 240 수치해석 · MATH 260 최적화 · MATH 301 측도·확률론 · MATH 310 확률과정 · MATH 320 함수해석 · MATH 330 통계적 추론",
+    "MATH": "MATH 120 확률통계 · MATH 201 해석학 (◐) · MATH 210 미분방정식 · MATH 220 다변수해석 · MATH 230 이산·조합론 · MATH 240 수치해석 · MATH 260 최적화 · MATH 301 측도·확률론 · MATH 310 확률과정 · MATH 320 함수해석",
     "ECON": "ECON 201 미시 · ECON 202 거시 · ECON 301 계량 · ECON 311 게임이론 · ECON 320 산업조직 · ECON 401 시계열 · ECON 520 수리경제 · ECON 601/602 미시·거시이론 · ECON 610 계량이론 · ECON 620 계산경제학 · ECON 630 금융경제학",
-    "NETS": "NETS 201 네트워크 기초 · NETS 310 통계물리 · NETS 320 랜덤그래프 · NETS 330 네트워크 동역학 · NETS 410 네트워크경제학 · NETS 510 복잡계 · NETS 520 경제물리학 · NETS 530 네트워크 추론",
+    "NETS": "NETS 310 통계물리 · NETS 320 랜덤그래프 · NETS 330 네트워크 동역학 · NETS 410 네트워크경제학 · NETS 510 복잡계 · NETS 520 경제물리학 · NETS 530 네트워크 추론",
     "AI": "AI 301 머신러닝 · AI 310 딥러닝 · AI 410 그래프 신경망 · AI 501 통계적 학습이론 · AI 520 강화학습 · AI 530 인과추론",
     "DEV": "Level 1 → 2 → 3 으로 한 계열이 닫혔습니다. 다음 후보: 데이터 파이프라인 · 관측성 심화 · 실전 트랙(멀티리전 · 비용)",
 }
 # figures pulled from the books themselves (img/figs); (file, link, dept code, caption)
 FIGS = [
     ("lafb-filters", "https://voidmain443.github.io/linear_algebra_foundation_book/book/p4-part-iv-linear-algebra-on-a/n4-the-numerics-of-least-squares-and.html", "MATH 211", "작은 특잇값을 얼마나 남기는가: ridge · TSVD · Landweber"),
-    ("calc-riemann", "https://voidmain443.github.io/Calculus_apostol_jupyterbook/part1/L07_lab.html", "MATH 101", "하합과 상합이 b³/3 으로 조여드는 과정, n = 4 · 10 · 40"),
+    ("calc-riemann", "https://voidmain443.github.io/Calculus_apostol_jupyterbook/", "MATH 101", "하합과 상합이 b³/3 으로 조여드는 과정, n = 4 · 10 · 40"),
     ("linalg-det", "https://voidmain443.github.io/linear_algebra_gilbert/l18-lab", "MATH 110", "행렬식은 넓이이고 부호는 방향이다"),
     ("eqdiary-envelope", "https://voidmain443.github.io/Equation_diary/w05-envelope", "ECON 510", "포락선 정리: 가치함수는 직선들의 상포락선이다"),
     ("econ101-gdp-co2", "https://voidmain443.github.io/economic_principle_book/chapter10", "ECON 101", "1인당 GDP 와 1인당 CO₂, 로그–로그"),
@@ -226,7 +241,7 @@ JOURNAL = [
     ("2026-09-18", "img/shots/econmap.jpg", '<b><a href="https://voidmain443.github.io/econometrics-map/">Econometrics Archive</a></b> — 논문 298편 · 교과서 10권 · 793개 링크의 지도와 타임라인 배포.'),
     ("2026-09-18", "img/shots/eqdiary-w04.jpg", '<b><a href="https://voidmain443.github.io/Equation_diary/">식 일기 · Understanding World on Equation</a></b> <sub><code>ECON 510</code></sub> — 1부 회차와 실습 노트북 공개, 부록(기호 대장 · 간극 21항목) 갱신.'),
     ("2026-09-10", "img/shots/rethink-post.jpg", f'<b><a href="{L["rethink"]}">Rethink</a></b> 블로그 열기 — 경제학과 세상을 잇는 글을 써 보는 시도.'),
-    ("2026-09-02", "img/shots/calculus.jpg", '<b><a href="https://voidmain443.github.io/Calculus_apostol_jupyterbook/intro.html">미적분학 79회</a></b> <sub><code>MATH 101</code></sub> — 재배포. 지도 A(두 개의 무한 연산)와 집필 진행표 추가.'),
+    ("2026-09-02", "img/shots/calculus.jpg", '<b><a href="https://voidmain443.github.io/Calculus_apostol_jupyterbook/">미적분학 79회</a></b> <sub><code>MATH 101</code></sub> — 재배포. 지도 A(두 개의 무한 연산)와 집필 진행표 추가.'),
     ("2026-08-28", "img/shots/proof.jpg", '<b><a href="https://voidmain443.github.io/pre_book_of_proof/intro.html">차근히 시작하는 증명법</a></b> <sub><code>MATH 150</code></sub> — 90주 3단계 구성으로 사이트 배포. 인쇄용 LaTeX 판은 별도 제작 중.'),
     ("2026-08-26", "img/shots/linalg.jpg", '<b><a href="https://voidmain443.github.io/pre_math_lecture_jupyter/intro.html">수학 재건</a></b> <sub><code>MATH 100</code></sub> 과 <b><a href="https://voidmain443.github.io/linear_algebra_gilbert/">선형대수 — 서술과 파이썬 구현</a></b> <sub><code>MATH 110</code></sub> 배포.'),
     ("2026-07-30", "img/shots/econpy.jpg", '<b><a href="https://voidmain443.github.io/ECONO_000/">경제학과 1학년을 위한 파이썬</a></b> <sub><code>ECON 100</code></sub> 2판 — 한 학기 피드백을 반영해 강의록을 교재로 다시 씀.'),
@@ -262,7 +277,7 @@ def header():
   <p><sub>ECONOMICS · ECONOMETRICS · NETWORKS &nbsp;—&nbsp; 경제학의 식과 모델을 공부하면서, 공부할 때 있었으면 했던 자료를 교재와 인터랙티브 사이트로 만들어 공개합니다.</sub></p>
   <p>{ib(L['site'], 'www.voidmain443.com', '배우면서 만든 것들', '111111', 'googlechrome', alt='개인 사이트 · 배우면서 만든 것들')}</p>
   <a href="{L['site']}"><img src="img/shots/site.gif" width="100%" alt="www.voidmain443.com — 교재 지도, 프로젝트 관제 화면, 글"/></a>
-  <p><sub>교재 51과목의 선수 지도 · 프로젝트 관제 화면 · 글 — 한곳에 모은 개인 사이트</sub></p>
+  <p><sub>다섯 학과 교재의 선수 지도 · 프로젝트 관제 화면 · 글 — 한곳에 모은 개인 사이트</sub></p>
   <p>
     {ib(L['linkedin'], 'LinkedIn', 'junha-park', '0A66C2', 'linkedin')}
     {ib(L['x'], 'X', '@voidmain443', '000000', 'x')}
@@ -275,7 +290,7 @@ def header():
 <tr>
 <td width="280"><a href="{L['rethink']}"><img src="{BLOG['img']}" width="280" alt="{BLOG['name']} blog"/></a></td>
 <td valign="middle">
-<sub>BLOG</sub><br/>
+<sub>BLOG · <a href="{L['rethink']}">blog.voidmain443.com</a></sub><br/>
 <b><a href="{L['rethink']}">{BLOG['name']}</a></b> — {BLOG['tagline']}<br/>
 <sub>{BLOG['desc']}</sub>
 </td>
@@ -330,8 +345,10 @@ def projects(compact=False):
         rows.append(f"<tr>\n{cells}</tr>")
     earlier = ""
     if PROJ_EARLIER:
-        cells = "".join(f'<td width="50%" valign="top"><table><tr><td width="200"><a href="{p["url"]}"><img src="{p["gif"]}" width="200" alt="{p["title"]}"/></a></td><td valign="top"><b><a href="{p["url"]}">{p["title"]}</a></b><br/><sub>{p["ko"]} · {" · ".join(f"<a href={chr(39)}{u}{chr(39)}>{n}</a>" for n, u in p["links"])}</sub></td></tr></table></td>' for p in PROJ_EARLIER)
-        earlier = "\n<h4>Earlier · 지난 프로젝트</h4>\n\n<table>\n<tr>" + cells + "</tr>\n</table>\n"
+        erows = []
+        for i in range(0, len(PROJ_EARLIER), 3):
+            erows.append("<tr>" + "".join(f'<td width="33%" valign="top"><a href="{p["url"]}"><img src="{p["gif"]}" alt="{p["title"]}"/></a><br/><b><a href="{p["url"]}">{p["title"]}</a></b><br/><sub>{p["ko"]}<br/>{" · ".join(f"<a href={chr(39)}{u}{chr(39)}>{n}</a>" for n, u in p["links"])}</sub></td>' for p in PROJ_EARLIER[i:i + 3]) + "</tr>")
+        earlier = "\n<h4>Earlier · 지난 프로젝트</h4>\n\n<table>\n" + "\n".join(erows) + "\n</table>\n"
     tail = "" if len(PROJ) % 2 else "\n" + tools_cell
     return head + "\n<table>\n" + "\n".join(rows) + "\n</table>\n" + earlier + tail
 
