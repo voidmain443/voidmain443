@@ -4,7 +4,7 @@
   <p><sub>ECONOMICS · ECONOMETRICS · NETWORKS &nbsp;—&nbsp; 경제학의 식과 모델을 공부하면서, 공부할 때 있었으면 했던 자료를 교재와 인터랙티브 사이트로 만들어 공개합니다.</sub></p>
   <p><a href="https://www.voidmain443.com/"><img src="https://img.shields.io/badge/www.voidmain443.com-%EB%B0%B0%EC%9A%B0%EB%A9%B4%EC%84%9C_%EB%A7%8C%EB%93%A0_%EA%B2%83%EB%93%A4-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="개인 사이트 · 배우면서 만든 것들"/></a></p>
   <a href="https://www.voidmain443.com/"><img src="img/shots/site.gif" width="100%" alt="www.voidmain443.com — 교재 지도, 프로젝트 관제 화면, 글"/></a>
-  <p><sub>교재 51과목의 선수 지도 · 프로젝트 관제 화면 · 글 — 한곳에 모은 개인 사이트</sub></p>
+  <p><sub>다섯 학과 교재의 선수 지도 · 프로젝트 관제 화면 · 글 — 한곳에 모은 개인 사이트</sub></p>
   <p>
     <a href="https://www.linkedin.com/in/junha-park-592630193/"><img src="https://img.shields.io/badge/LinkedIn-junha--park-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn · junha-park"/></a>
     <a href="https://x.com/voidmain443"><img src="https://img.shields.io/badge/X-%40voidmain443-000000?style=flat-square&logo=x&logoColor=white" alt="X · @voidmain443"/></a>
@@ -15,11 +15,11 @@
 
 <table align="center">
 <tr>
-<td width="280"><a href="https://voidmain443.github.io/github_blog_engine/"><img src="img/shots/rethink-card.jpg" width="280" alt="Rethink blog"/></a></td>
+<td width="280"><a href="https://blog.voidmain443.com/"><img src="img/shots/rethink-card.jpg" width="280" alt="Rethink blog"/></a></td>
 <td valign="middle">
-<sub>BLOG</sub><br/>
-<b><a href="https://voidmain443.github.io/github_blog_engine/">Rethink</a></b> — 숫자로 재고, 역사에 놓고, 다시 생각한다.<br/>
-<sub>경제학과 세상을 잇는 글을 써 보는 시도입니다. 현안을 데이터로 읽고, 역사와 경제학의 눈으로 다시 생각해 봅니다.</sub>
+<sub>BLOG · <a href="https://blog.voidmain443.com/">blog.voidmain443.com</a></sub><br/>
+<b><a href="https://blog.voidmain443.com/">Rethink</a></b> — 지금의 경제를 자료와 역사로 다시 읽는다.<br/>
+<sub>경제학과 세상을 잇는 글을 써 보는 시도입니다. 현안을 공개 자료로 직접 계산하고, 경제학의 분석 틀과 지난 사례에 비추어 다시 읽습니다. 글이 다룬 개념 · 자료 · 문헌은 생각의 지도로 이어 둡니다.</sub>
 </td>
 </tr>
 </table>
@@ -44,41 +44,41 @@ Learning and DEV journey, 공부할 교재들과 부족했던 부분들을 과�
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://voidmain443.github.io/moniac/"><img src="img/shots/moniac.gif" alt="moniac"/></a>
+<h4><a href="https://voidmain443.github.io/moniac/">moniac</a> <sub>경제학자를 위한 시스템 다이내믹스 · Python 패키지</sub></h4>
+<p>재고와 흐름, 피드백 고리로 경제를 모형화하는 파이썬 패키지. 모형은 파이썬 코드이고, 실행 결과는 pandas 표, 사고실험은 한 줄짜리 NumPy 앙상블로 돌아간다. 모형은 그대로 읽히는 SD-Markdown 문서로 저장되고, 내 컴퓨터의 스튜디오에서 슬라이더와 재생기로 움직임을 본다. FRED · 세계은행 · 한국은행 ECOS · KOSIS 연결, 출판된 경제 모형 11개, 영어 · 한국어 문서. 알파판.</p>
+<p><sub><a href="https://voidmain443.github.io/moniac/">문서</a> · <a href="https://voidmain443.github.io/moniac/getting-started/">시작하기</a> · <a href="https://voidmain443.github.io/moniac/library/">모형 라이브러리</a> · <a href="https://pypi.org/project/moniac/">PyPI</a> · <a href="https://github.com/voidmain443/moniac">GitHub</a></sub><br/><img src="https://img.shields.io/badge/PyPI_0.1.0-3775A9?style=flat-square&logo=pypi&logoColor=white" alt="PyPI 0.1.0"/> <img src="https://img.shields.io/badge/NumPy_%C2%B7_pandas-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy · pandas"/> <img src="https://img.shields.io/badge/MIT-2ea44f?style=flat-square" alt="MIT"/></p></td>
 <td width="50%" valign="top"><a href="https://voidmain443.github.io/Frontier_economics_BA/"><img src="img/shots/crosssection.gif" alt="단면 · Cross-Section"/></a>
 <h4><a href="https://voidmain443.github.io/Frontier_economics_BA/">단면 · Cross-Section</a> <sub>교과서의 경제 그래프는 고차원 구조의 단면이다</sub></h4>
 <p>경제학 학부 과정을 개념 그래프 위에서 다시 설계하고, 그 설계를 공간으로 보여 주는 런칭 사이트. 1부 고전 교재는 주체와 시장이 하나씩 더해지는 8단계 · 그림 30개이고, 페이지를 공간으로 접으면 각 그림이 고정해 둔 축이 제자리에서 솟는다(WebGPU).</p>
 <p><sub><a href="https://voidmain443.github.io/Frontier_economics_BA/">English</a> · <a href="https://voidmain443.github.io/Frontier_economics_BA/index.ko.html">한국어</a> · <a href="https://voidmain443.github.io/Frontier_economics_BA/classical.html">1부 고전 교재</a></sub><br/><img src="https://img.shields.io/badge/WebGPU-005A9C?style=flat-square&logo=webgpu&logoColor=white" alt="WebGPU"/> <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages"/> <img src="https://img.shields.io/badge/M0-59636e?style=flat-square" alt="M0"/></p></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://voidmain443.github.io/2026_product_space/"><img src="img/shots/supplychain.gif" alt="Global Supply Chain Risk Analysis"/></a>
 <h4><a href="https://voidmain443.github.io/2026_product_space/">Global Supply Chain Risk Analysis</a> <sub>세미나 청강 뒤 직접 구현한 해설 노트</sub></h4>
 <p>LLM 으로 품목 간 공급망 구조를 찾아내고 네트워크 방법으로 리스크를 재는 한국은행 발표(이민영, 2026)를 발표 순서대로 따라가며 다시 구현했다. BACI 1.8억 건 무역 자료와 한은 산업연관표로 복제한 지표 · 회귀, 품목 518개의 3D 공급망 공간, 슬라이드별 팩트체크 대조표.</p>
 <p><sub><a href="https://voidmain443.github.io/2026_product_space/">3D 공급망 공간</a> · <a href="https://voidmain443.github.io/2026_product_space/#method">Method</a> · <a href="https://voidmain443.github.io/2026_product_space/#result">Result</a></sub><br/><img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/> <img src="https://img.shields.io/badge/NetworkX-3776AB?style=flat-square&logo=python&logoColor=white" alt="NetworkX"/> <img src="https://img.shields.io/badge/BACI_%C2%B7_ECOS-1a4f7a?style=flat-square" alt="BACI · ECOS"/></p></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://voidmain443.github.io/project_consulting_with_gh/"><img src="img/shots/pmgh.gif" alt="PM을 위한 GitHub CLI"/></a>
 <h4><a href="https://voidmain443.github.io/project_consulting_with_gh/">PM을 위한 GitHub CLI</a> <sub>이슈와 PR 기록으로 완료 확률을 계산하고 병목을 찾는다</sub></h4>
 <p>기획자와 PM이 gh 로 백로그 · 스프린트 · PR · 회의 기록을 운영하고(1단계), 같은 기록을 이벤트 로그로 바꿔 프로세스 마이닝으로 병목을 찾는(2단계) 실습 과정. Level 1 여섯 회차에 측정 · 통제 · 마이닝 심화 · PM 본류 네 트랙. 22회 × 180분, 키트 스크립트 44개.</p>
 <p><sub><a href="https://voidmain443.github.io/project_consulting_with_gh/level1.html">Level 1</a> · <a href="https://voidmain443.github.io/project_consulting_with_gh/lab14-evm.html">EVM 계산기</a> · <a href="https://voidmain443.github.io/project_consulting_with_gh/lab21-process-mining.html">프로세스 지도</a></sub><br/><img src="https://img.shields.io/badge/GitHub_CLI-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub CLI"/> <img src="https://img.shields.io/badge/PM4Py-3776AB?style=flat-square&logo=python&logoColor=white" alt="PM4Py"/> <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages"/></p></td>
-<td width="50%" valign="top"><a href="https://voidmain443.github.io/inequality-atlas/"><img src="img/shots/inequality.gif" alt="Inequality Atlas"/></a>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://voidmain443.github.io/inequality-atlas/"><img src="img/shots/inequality.jpg" alt="Inequality Atlas"/></a>
 <h4><a href="https://voidmain443.github.io/inequality-atlas/">Inequality Atlas</a> <sub>같은 지니계수를 가진 두 나라는 정말 비슷하게 불평등할까</sub></h4>
 <p>20개국 · 1980–2024 · 7개 데이터베이스. 회전하는 지구본에서 나라를 고르면 본문의 차트가 따라 바뀌는 장편 데이터 스토리. 정의가 다른 시계열은 잇지 않고, 추정된 해는 추정이라 적고, 비교 가능성 자체를 분석 대상으로 삼는다. 한국어 · 영어.</p>
 <p><sub><a href="https://voidmain443.github.io/inequality-atlas/">지구본</a> · <a href="https://voidmain443.github.io/inequality-atlas/#01">01 같은 지니, 다른 불평등</a></sub><br/><img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/> <img src="https://img.shields.io/badge/D3-F9A03C?style=flat-square&logo=d3&logoColor=white" alt="D3"/> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/></p></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://voidmain443.github.io/production-atlas/"><img src="img/shots/atlas.jpg" alt="생산의 해부학 · The Production Atlas"/></a>
 <h4><a href="https://voidmain443.github.io/production-atlas/">생산의 해부학 · The Production Atlas</a> <sub>생산함수 추정 문헌의 인터랙티브 아틀라스</sub></h4>
 <p>보이지 않는 생산성을 어떻게 추정할까. 한 줄의 생산함수 뒤에 숨은 90여 년의 논쟁을 7개 장의 스크롤 설명과 회전하는 3D 생산 표면으로 따라간다. 논문 20편의 해설과 OP · LP · ACF · Wooldridge 추정량을 브라우저에서 직접 돌리는 시뮬레이션.</p>
 <p><sub><a href="https://voidmain443.github.io/production-atlas/">본문</a> · <a href="https://voidmain443.github.io/production-atlas/atlas.html">논문 아틀라스</a></sub><br/><img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/> <img src="https://img.shields.io/badge/D3-F9A03C?style=flat-square&logo=d3&logoColor=white" alt="D3"/> <img src="https://img.shields.io/badge/KaTeX-1a4f7a?style=flat-square" alt="KaTeX"/></p></td>
-<td width="50%" valign="top"><a href="https://voidmain443.github.io/follow_the_metrics_for_PM/"><img src="img/shots/ftm.jpg" alt="Follow the Metrics for PM"/></a>
-<h4><a href="https://voidmain443.github.io/follow_the_metrics_for_PM/">Follow the Metrics for PM</a> <sub>숫자를 읽고, 다음 결정을 설명하는 힘</sub></h4>
-<p>지표의 역사와 측정 방법을 제품의 판단으로 잇는 인터랙티브 교재. 본문 24장과 장별 연습문제 해설, 65개 지표 · 측정 방법 요약집. 분모 · 시간 · 비용 · 비교 조건을 바꿔 가며 직접 계산해 본다.</p>
-<p><sub><a href="https://voidmain443.github.io/follow_the_metrics_for_PM/read/01/">첫 장</a> · <a href="https://voidmain443.github.io/follow_the_metrics_for_PM/materials/">지표 사전</a></sub><br/><img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages"/></p></td>
 </tr>
 </table>
 
 <h4>Earlier · 지난 프로젝트</h4>
 
 <table>
-<tr><td width="50%" valign="top"><table><tr><td width="200"><a href="https://voidmain443.github.io/econometrics-map/"><img src="img/shots/econmap.jpg" width="200" alt="Econometrics Archive"/></a></td><td valign="top"><b><a href="https://voidmain443.github.io/econometrics-map/">Econometrics Archive</a></b><br/><sub>교과서 뒤의 논문들 · <a href='https://voidmain443.github.io/econometrics-map/map.html'>지도</a> · <a href='https://voidmain443.github.io/econometrics-map/timeline.html'>타임라인</a> · <a href='https://voidmain443.github.io/econometrics-map/textbooks.html'>교과서에서 시작</a></sub></td></tr></table></td><td width="50%" valign="top"><table><tr><td width="200"><a href="https://github.com/voidmain443/overleaf_study_guide"><img src="img/shots/overleaf.jpg" width="200" alt="Overleaf와 LaTeX으로 경제학 논문 쓰기"/></a></td><td valign="top"><b><a href="https://github.com/voidmain443/overleaf_study_guide">Overleaf와 LaTeX으로 경제학 논문 쓰기</a></b><br/><sub>서지에서 투고까지 · <a href='https://github.com/voidmain443/overleaf_study_guide'>저장소</a> · <a href='https://github.com/voidmain443/overleaf_study_guide/blob/main/guide/latex-paper-guide.pdf'>교안 PDF</a> · <a href='https://github.com/voidmain443/overleaf_study_guide/tree/main/starter'>시작 프로젝트</a></sub></td></tr></table></td></tr>
+<tr><td width="33%" valign="top"><a href="https://voidmain443.github.io/follow_the_metrics_for_PM/"><img src="img/shots/ftm.jpg" alt="Follow the Metrics for PM"/></a><br/><b><a href="https://voidmain443.github.io/follow_the_metrics_for_PM/">Follow the Metrics for PM</a></b><br/><sub>숫자를 읽고, 다음 결정을 설명하는 힘<br/><a href='https://voidmain443.github.io/follow_the_metrics_for_PM/read/01/'>첫 장</a> · <a href='https://voidmain443.github.io/follow_the_metrics_for_PM/chapters/metrics-handbook.html'>지표 요약집</a></sub></td><td width="33%" valign="top"><a href="https://voidmain443.github.io/econometrics-map/"><img src="img/shots/econmap.jpg" alt="Econometrics Archive"/></a><br/><b><a href="https://voidmain443.github.io/econometrics-map/">Econometrics Archive</a></b><br/><sub>교과서 뒤의 논문들<br/><a href='https://voidmain443.github.io/econometrics-map/map.html'>지도</a> · <a href='https://voidmain443.github.io/econometrics-map/timeline.html'>타임라인</a> · <a href='https://voidmain443.github.io/econometrics-map/textbooks.html'>교과서에서 시작</a></sub></td><td width="33%" valign="top"><a href="https://github.com/voidmain443/overleaf_study_guide"><img src="img/shots/overleaf.jpg" alt="Overleaf와 LaTeX으로 경제학 논문 쓰기"/></a><br/><b><a href="https://github.com/voidmain443/overleaf_study_guide">Overleaf와 LaTeX으로 경제학 논문 쓰기</a></b><br/><sub>서지에서 투고까지<br/><a href='https://github.com/voidmain443/overleaf_study_guide'>저장소</a> · <a href='https://github.com/voidmain443/overleaf_study_guide/blob/main/guide/latex-paper-guide.pdf'>교안 PDF</a> · <a href='https://github.com/voidmain443/overleaf_study_guide/tree/main/starter'>시작 프로젝트</a></sub></td></tr>
 </table>
 
 <h4>Smaller tools · 작은 도구들</h4>
@@ -107,25 +107,26 @@ Learning and DEV journey, 공부할 교재들과 부족했던 부분들을 과�
 
 <h3><img src="https://img.shields.io/badge/MATH-%EC%88%98%ED%95%99-2f6f4f?style=flat-square" alt="MATH · 수학"/> &nbsp;수학 <sub>증명 수준의 기초. 나머지 셋이 그 위에 선다.</sub></h3>
 
-<p align="center"><a href="https://voidmain443.github.io/pre_math_lecture_jupyter/intro.html"><img src="img/cover-premath.svg" width="15%" alt="수학 재건"/></a> <a href="https://voidmain443.github.io/pre_book_of_proof/intro.html"><img src="img/cover-proof.svg" width="15%" alt="차근히 시작하는 증명법"/></a> <a href="https://voidmain443.github.io/Calculus_apostol_jupyterbook/intro.html"><img src="img/cover-calculus.svg" width="15%" alt="미적분학 79회"/></a> <a href="https://voidmain443.github.io/linear_algebra_gilbert/"><img src="img/cover-linalg.svg" width="15%" alt="선형대수 — 서술과 파이썬 구현"/></a> <a href="https://voidmain443.github.io/linear_algebra_foundation_book/"><img src="img/cover-linalg2.svg" width="15%" alt="선형대수학, 다시 그리고 깊게"/></a> <a href="https://voidmain443.github.io/mathematical_statistics/"><img src="img/cover-mathstat.svg" width="15%" alt="수리통계학 × 통계학의 역사"/></a></p>
+<p align="center"><a href="https://voidmain443.github.io/pre_math_lecture_jupyter/intro.html"><img src="img/cover-premath.svg" width="15%" alt="수학 재건"/></a> <a href="https://voidmain443.github.io/pre_book_of_proof/intro.html"><img src="img/cover-proof.svg" width="15%" alt="차근히 시작하는 증명법"/></a> <a href="https://voidmain443.github.io/Calculus_apostol_jupyterbook/"><img src="img/cover-calculus.svg" width="15%" alt="역사와 함께 커가는 미적분학"/></a> <a href="https://voidmain443.github.io/linear_algebra_gilbert/"><img src="img/cover-linalg.svg" width="15%" alt="선형대수 — 서술과 파이썬 구현"/></a> <a href="https://voidmain443.github.io/linear_algebra_foundation_book/"><img src="img/cover-linalg2.svg" width="15%" alt="선형대수학, 다시 그리고 깊게"/></a> <a href="https://voidmain443.github.io/mathematical_statistics/"><img src="img/cover-mathstat.svg" width="15%" alt="수리통계학 × 통계학의 역사"/></a></p>
 
 - **[수학 재건 · Foundations before Calculus](https://voidmain443.github.io/pre_math_lecture_jupyter/intro.html)** — arithmetic, algebra and single-variable calculus rebuilt out of a 36-week study group; every chapter carries the errors people actually made.<br/><sub>`MATH 100` · 43 chapters · 4 parts · ●</sub>
 - **[차근히 시작하는 증명법 · Where Proof Begins](https://voidmain443.github.io/pre_book_of_proof/intro.html)** — logic, sets, induction and the standard strategies, worked slowly enough that a first proof course stops being a wall: Hammack, then Solow, then Chartrand.<br/><sub>`MATH 150` · 90 weeks · 3 stages · ●</sub>
-- **[미적분학 79회 · Calculus, after Apostol](https://voidmain443.github.io/Calculus_apostol_jupyterbook/intro.html)** — integration before differentiation, aimed the whole way at ∫<sub>Ω</sub> dω = ∫<sub>∂Ω</sub> ω.<br/><sub>`MATH 101` · 79 sessions · 6 parts · ◐</sub>
+- **[역사와 함께 커가는 미적분학 · Calculus, growing with its history](https://voidmain443.github.io/Calculus_apostol_jupyterbook/)** — Apostol's order, integration before differentiation, retold as 82 exhibition rooms from the fifth century BC to 1931: solve each idea by hand, check it on screen, and read it where it was born; aimed the whole way at ∫<sub>Ω</sub> dω = ∫<sub>∂Ω</sub> ω.<br/><sub>`MATH 101` · 82 rooms · 6 parts · 5th century BC → 1931 · ●</sub>
 - **[선형대수 — 서술과 파이썬 구현 · Linear Algebra, 18.06 rebuilt](https://voidmain443.github.io/linear_algebra_gilbert/)** — each lecture split into a written argument and a NumPy notebook, with a fixed colour convention for domain, codomain, error and subspace.<br/><sub>`MATH 110` · 34 lectures · 9 acts · ●</sub>
 - **[선형대수학, 다시 그리고 깊게 · Linear Algebra, Again and Deeper](https://voidmain443.github.io/linear_algebra_foundation_book/)** — the sequel to 18.06: matrices demoted to coordinate representations, a numerical footnote on every theory chapter, econometrics recovered as projection in Part VI.<br/><sub>`MATH 211` · 60 chapters · 9 parts · 45 weeks · ◐</sub>
 - **[수리통계학 × 통계학의 역사 · Mathematical Statistics, with its history](https://voidmain443.github.io/mathematical_statistics/)** — qualifying-exam mathematical statistics in sixteen sessions, each starting from the historical problem the theorem was built to solve; 116 core theorems proved step by step with a reason on every line, re-implemented in numpy against scipy, then rewritten by hand in the workbook; three 180-minute mock quals.<br/><sub>`MATH 330` · 16 sessions · 790 pages · 675 exercises · 547 workbook items · ●</sub>
 
-<details><summary><sub>전체 계획 · planned volumes in MATH</sub></summary><br/><sub>MATH 120 확률통계 · MATH 201 해석학 (◐) · MATH 210 미분방정식 · MATH 220 다변수해석 · MATH 230 이산·조합론 · MATH 240 수치해석 · MATH 260 최적화 · MATH 301 측도·확률론 · MATH 310 확률과정 · MATH 320 함수해석 · MATH 330 통계적 추론</sub></details>
+<details><summary><sub>전체 계획 · planned volumes in MATH</sub></summary><br/><sub>MATH 120 확률통계 · MATH 201 해석학 (◐) · MATH 210 미분방정식 · MATH 220 다변수해석 · MATH 230 이산·조합론 · MATH 240 수치해석 · MATH 260 최적화 · MATH 301 측도·확률론 · MATH 310 확률과정 · MATH 320 함수해석</sub></details>
 
 <h3><img src="https://img.shields.io/badge/ECON-%EA%B2%BD%EC%A0%9C%ED%95%99-1a4f7a?style=flat-square" alt="ECON · 경제학"/> &nbsp;경제학 <sub>원론에서 계산경제학과 네트워크경제학까지.</sub></h3>
 
-<p align="center"><a href="https://voidmain443.github.io/ECONO_000/"><img src="img/cover-econpy.svg" width="15%" alt="경제학과 1학년을 위한 파이썬 (2판)"/></a> <a href="https://voidmain443.github.io/economic_principle_book/"><img src="img/cover-econ101.svg" width="15%" alt="경제학원론"/></a> <a href="https://voidmain443.github.io/Equation_diary/"><img src="img/cover-eqdiary.svg" width="15%" alt="식 일기"/></a></p>
+<p align="center"><a href="https://voidmain443.github.io/ECONO_000/"><img src="img/cover-econpy.svg" width="15%" alt="경제학과 1학년을 위한 파이썬 (2판)"/></a> <a href="https://voidmain443.github.io/economic_principle_book/"><img src="img/cover-econ101.svg" width="15%" alt="경제학원론"/></a> <a href="https://voidmain443.github.io/Equation_diary/"><img src="img/cover-eqdiary.svg" width="15%" alt="식 일기"/></a> <a href="https://voidmain443.github.io/FRM_STUDY_NOTE/"><img src="img/cover-frmrisk.svg" width="15%" alt="잃을 수 있는 돈을 미리 가늠하는 법"/></a></p>
 
 - **[경제학과 1학년을 위한 파이썬 (2판) · Python for Economists](https://voidmain443.github.io/ECONO_000/)** — from variables and loops to supply-and-demand models in Matplotlib; second edition rewritten from a semester of student feedback.<br/><sub>`ECON 100` · 8 weeks · 11 chapters · ●</sub>
 - **[경제학원론 · Principles of Economics](https://voidmain443.github.io/economic_principle_book/)** — taught against open data (Maddison, World Bank, OWID, Penn World Table) instead of drawn diagrams.<br/><sub>`ECON 101` · 15 chapters · 4 parts · ●</sub>
 - **[식 일기 · Understanding World on Equation](https://voidmain443.github.io/Equation_diary/)** — a math camp on reading, not solving: what each symbol names, which assumption each line leans on, where undergraduate and graduate readings part ways.<br/><sub>`ECON 510` · 24 weeks · 3 parts · ◐</sub>
-- **[FRM 교안 · 밑바닥부터 조립하는 금융 리스크 관리 · Financial Risk, assembled from scratch](https://voidmain443.github.io/FRM_STUDY_NOTE/)** — build every tool by hand first, then check it against libraries, closed forms and the regulation, then break it on purpose; real data snapshots from EODHD, pinned for reproducibility.<br/><sub>`ECON 640` · 73 sessions · 5 semesters · 3 final, 38 drafted · ◐</sub>
+- **[잃을 수 있는 돈을 미리 가늠하는 법 · Financial Risk, assembled from scratch (FRM)](https://voidmain443.github.io/FRM_STUDY_NOTE/)** — build every risk tool by hand first, check it against libraries, closed forms and the regulation, then break it on purpose; each tool is tried in a world whose answers are known before it meets real market records and past crises.<br/><sub>`ECON 640` · 73 sessions · 190 lectures · all drafted, 3 final · ◐</sub>
+- **CFA 교안 · Investment Analysis, Levels I–III** — the official CFA learning outcomes studied against real market and company data: every session has a reading, a notebook with its outputs, exam links and a judgment task, with a Level I CBT and mock exams; local-only, because it carries vendor data.<br/><sub>`ECON 650` · 3 levels · 6 semesters · 144 sessions · 1,476 CBT items · ◐</sub>
 
 <details><summary><sub>전체 계획 · planned volumes in ECON</sub></summary><br/><sub>ECON 201 미시 · ECON 202 거시 · ECON 301 계량 · ECON 311 게임이론 · ECON 320 산업조직 · ECON 401 시계열 · ECON 520 수리경제 · ECON 601/602 미시·거시이론 · ECON 610 계량이론 · ECON 620 계산경제학 · ECON 630 금융경제학</sub></details>
 
@@ -136,7 +137,7 @@ Learning and DEV journey, 공부할 교재들과 부족했던 부분들을 과�
 - **[경제학자를 위한 네트워크 과학 · Networks for Economists](https://voidmain443.github.io/Econ_network_science/)** — from graph theory to network econometrics in 24 months: solve each small example by hand, rebuild the model in Python, then apply it to BEA, OECD, CEPII, BIS and SEC data.<br/><sub>`NETS 201` · 56 chapters · 4 semesters · 1,487 exercises · ●</sub>
 - **네트워크 과학의 수학 · Mathematics of Network Science** — the bridge from economics toward AI; graphs, measures, random graphs and the statistical physics behind them.<br/><sub>`NETS 301` · 64-page manuscript · ◐</sub>
 
-<details><summary><sub>전체 계획 · planned volumes in NETS</sub></summary><br/><sub>NETS 201 네트워크 기초 · NETS 310 통계물리 · NETS 320 랜덤그래프 · NETS 330 네트워크 동역학 · NETS 410 네트워크경제학 · NETS 510 복잡계 · NETS 520 경제물리학 · NETS 530 네트워크 추론</sub></details>
+<details><summary><sub>전체 계획 · planned volumes in NETS</sub></summary><br/><sub>NETS 310 통계물리 · NETS 320 랜덤그래프 · NETS 330 네트워크 동역학 · NETS 410 네트워크경제학 · NETS 510 복잡계 · NETS 520 경제물리학 · NETS 530 네트워크 추론</sub></details>
 
 <h3><img src="https://img.shields.io/badge/AI-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-8a5622?style=flat-square" alt="AI · 인공지능"/> &nbsp;인공지능 <sub>데이터 기초에서 그래프 신경망까지. 넷이 모이는 곳.</sub></h3>
 
@@ -146,6 +147,7 @@ Learning and DEV journey, 공부할 교재들과 부족했던 부분들을 과�
 - **[SQL_in_deep · 튜너의 1년 · A Tuner's First Year](https://voidmain443.github.io/SQL_in_deep/)** — Oracle SQL tuning as a story: a tuner three days into the job fixes the same six pieces of code over nineteen episodes and writes the in-house standard in the last one; every call is made on logical reads you measure yourself, and 700 SQLP-style problems are graded in the browser.<br/><sub>`AI 100` · 19 episodes · 700 graded problems · Oracle 26ai · ◐</sub>
 - **ADP 실습 교재 · Data Analysis with pandas** — read, analyse and report: access audits, ledger reconciliation, checkout funnels, return distributions, delivery sampling.<br/><sub>`AI 110` · 24 projects · 316 notebooks · 500 problems · ◐</sub>
 - **[8주 생성형 AI 집중 과정 · Generative AI, local edition](https://github.com/voidmain443/8week_AI_with_GeminiAPI)** — Google × Kaggle's intensives redesigned as eight Thursday sessions: prompting, embeddings, RAG, function calling, agents, fine-tuning, MLOps.<br/><sub>`AI 200` · 8 weeks · Gemini API · ●</sub>
+- **온톨로지 · 지식 표현과 추론 · 지식그래프 · Ontology, KRR and Knowledge Graphs** — a four-semester KRR course as 60 lab chapters, from description-logic reasoning and logic programming to knowledge-graph embeddings and LLMs bound to formal logic; every engine the reader writes is tested against real reasoners such as HermiT, clingo, Soufflé and PyKEEN.<br/><sub>`AI 420` · 4 semesters · 60 chapters · designed, pilot chapter · ◐</sub>
 
 <details><summary><sub>전체 계획 · planned volumes in AI</sub></summary><br/><sub>AI 301 머신러닝 · AI 310 딥러닝 · AI 410 그래프 신경망 · AI 501 통계적 학습이론 · AI 520 강화학습 · AI 530 인과추론</sub></details>
 

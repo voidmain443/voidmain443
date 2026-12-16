@@ -375,6 +375,32 @@ def fig_plan():
     return "".join(o)
 
 
+def fig_var():
+    """A profit-and-loss histogram with a fat left tail: the 99 % VaR line and the expected shortfall beyond it."""
+    o = []
+    x0, w, base = 78, 304, 414
+    n = 26
+    bw = w / n
+
+    def dens(t):  # losses on the left; a fading exponential tail fattens it
+        z = (t - 0.56) * 5.2
+        return math.exp(-0.5 * z * z) + 0.16 * math.exp(-t / 0.22)
+
+    peak = max(dens((i + 0.5) / n) for i in range(n))
+    var_i = 4
+    for i in range(n):
+        h = 168 * dens((i + 0.5) / n) / peak
+        x = x0 + i * bw
+        tail = i < var_i
+        o.append(f'<rect x="{x+1:.1f}" y="{base-h:.1f}" width="{bw-2:.1f}" height="{h:.1f}" fill="#fff" fill-opacity="{0.85 if tail else 0.16}" stroke="#fff" stroke-width="0.8" stroke-opacity="{0.9 if tail else 0.45}"/>')
+    vx = x0 + var_i * bw
+    o.append(f'<line x1="{vx:.1f}" y1="{base}" x2="{vx:.1f}" y2="{base-186}" stroke="#fff" stroke-width="1.6" opacity="0.9" stroke-dasharray="5 4"/>')
+    o.append(f'<path d="M {x0+1:.1f} {base-52} L {x0+1:.1f} {base-58} L {vx-3:.1f} {base-58} L {vx-3:.1f} {base-52}" fill="none" stroke="#fff" stroke-width="1.3" opacity="0.85"/>')
+    o.append(f'<circle cx="{(x0 + vx) / 2:.1f}" cy="{base-58}" r="3.2" fill="#fff" opacity="0.95"/>')
+    o.append(f'<line x1="{x0}" y1="{base}" x2="{x0+w}" y2="{base}" stroke="#fff" stroke-width="1" opacity="0.5"/>')
+    return "".join(o)
+
+
 # ------------------------------------------------------------------ books
 BOOKS = [
     dict(key="premath", dept="MATH", code="MATH 100",
@@ -384,8 +410,8 @@ BOOKS = [
          ko="증명법", en="Where proof begins",
          meta="논리 · 집합 · 증명 전략", tech="Jupyter Book", status="PUBLISHED", fig=fig_proof),
     dict(key="calculus", dept="MATH", code="MATH 101",
-         ko="미적분학", en="Calculus, after Apostol",
-         meta="79 sessions · 6 parts", tech="Jupyter Book", status="IN PROGRESS", fig=fig_calculus),
+         ko="역사와 함께 커가는 미적분학", en="Calculus, growing with its history",
+         meta="82 rooms · 6 parts · 5th c. BC → 1931", tech="Jupyter Book", status="PUBLISHED", fig=fig_calculus),
     dict(key="linalg", dept="MATH", code="MATH 110",
          ko="선형대수학", en="Linear algebra, 18.06 rebuilt",
          meta="34 lectures · 9 acts", tech="MyST · NumPy", status="PUBLISHED", fig=fig_subspaces),
@@ -398,12 +424,12 @@ BOOKS = [
     dict(key="linalg2", dept="MATH", code="MATH 211",
          ko="선형대수학, 다시 깊게", en="Linear algebra, again and deeper",
          meta="60 chapters · 9 parts · 45 weeks", tech="Jupyter Book · NumPy", status="IN PROGRESS", fig=fig_spectral),
+    dict(key="frmrisk", dept="ECON", code="ECON 640",
+         ko="잃을 수 있는 돈을 미리 가늠하는 법", en="Financial risk, assembled from scratch",
+         meta="73 sessions · 190 lectures · 5 semesters", tech="notebooks · pinned market data", status="IN PROGRESS", fig=fig_var),
     dict(key="eqdiary", dept="ECON", code="ECON 510",
          ko="식 일기", en="Understanding world on equation",
          meta="24 weeks · math camp", tech="MyST · notebooks", status="IN PROGRESS", fig=fig_envelope),
-    dict(key="econmap", dept="ECON", code="ECON 301 · ARCHIVE",
-         ko="계량경제학 아카이브", en="Papers behind the textbooks",
-         meta="298 papers · 189 chapters · 10 books", tech="static site · Obsidian vault", status="PUBLISHED", fig=fig_lineage),
     dict(key="builddb", dept="AI", code="AI 105",
          ko="DB 직접 만들기", en="Oracle, rebuilt in Python",
          meta="19 units · 3 volumes · 10,980 lines", tech="React book · pytest", status="PUBLISHED", fig=fig_block),
@@ -436,7 +462,8 @@ def build(b):
 
     t, _ = sh.text(b["code"], MONO_B, "mb", 15, PAD, 76, "#ffffff", tracking=2.2, opacity=0.85)
     o.append(t)
-    t, _ = sh.text(b["ko"], NOTO_B, "nb", 31, PAD, 126, "#ffffff")
+    ko_size = sh.fit(b["ko"], NOTO_B, "nb", 31, W - 2 * PAD)
+    t, _ = sh.text(b["ko"], NOTO_B, "nb", ko_size, PAD, 126, "#ffffff")
     o.append(t)
     t, _ = sh.text(b["en"], NOTO_R, "nr", 14.5, PAD, 154, "#ffffff", opacity=0.72)
     o.append(t)

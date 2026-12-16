@@ -11,7 +11,7 @@ LANES = [
     ("MATH", "수학", [
         ("MATH 100", "Math Rebuild",        "수학 재건",     1, "pub",  "base"),
         ("MATH 150", "Proof and Logic",     "증명법",        2, "pub",  "base"),
-        ("MATH 101", "Calculus",            "미적분학",      2, "wip",  "ug"),
+        ("MATH 101", "Calculus",            "미적분학",      2, "pub",  "ug"),
         ("MATH 110", "Linear Algebra",      "선형대수학",    2, "pub",  "ug"),
         ("MATH 211", "Linear Algebra II",   "선형대수학 심화", 3, "wip",  "ug"),
         ("MATH 120", "Probability & Stats", "확률통계",      3, "plan", "ug"),
@@ -43,6 +43,7 @@ LANES = [
         ("ECON 610", "Econometric Theory",    "계량이론",      6, "plan", "grad"),
         ("ECON 630", "Financial Economics",   "금융경제학",    6, "plan", "grad"),
         ("ECON 640", "Financial Risk",        "금융 리스크",   6, "wip",  "grad"),
+        ("ECON 650", "Investment Analysis",   "투자분석·CFA",  6, "wip",  "grad"),
     ]),
     ("NETS", "네트워크 과학", [
         ("NETS 201", "Networks for Economists", "네트워크 과학", 3, "pub",  "ug"),
@@ -56,13 +57,14 @@ LANES = [
         ("NETS 530", "Inference on Networks", "네트워크 추론",   6, "plan", "grad"),
     ]),
     ("AI", "인공지능", [
-        ("AI 100", "SQL Professional",     "SQL 전문가",     2, "wip",  "base"),
+        ("AI 100", "SQL Tuning",           "SQL 튜닝",       2, "wip",  "base"),
         ("AI 105", "Build a Database",     "DB 직접 만들기", 2, "pub",  "base"),
         ("AI 200", "Generative AI",        "생성형 AI",      2, "pub",  "base"),
         ("AI 110", "Data Analysis",        "판다스 분석",    3, "wip",  "base"),
         ("AI 301", "Machine Learning",     "머신러닝",       4, "plan", "ug"),
         ("AI 310", "Deep Learning",        "딥러닝",         5, "plan", "ug"),
         ("AI 520", "Reinforcement Learning", "강화학습",     5, "plan", "grad"),
+        ("AI 420", "Knowledge Graphs",     "온톨로지·지식그래프", 5, "wip", "ug"),
         ("AI 410", "Graph Neural Nets",    "그래프 신경망",  6, "plan", "grad"),
         ("AI 501", "Learning Theory",      "통계적 학습이론", 6, "plan", "grad"),
         ("AI 530", "Causal Inference",     "인과추론",       6, "plan", "grad"),
@@ -91,7 +93,7 @@ EDGES = [  # (src, dst) inside one department; always left to right
     ("ECON 201", "ECON 311"), ("ECON 201", "ECON 320"), ("ECON 510", "ECON 520"),
     ("ECON 301", "ECON 401"), ("ECON 520", "ECON 601"), ("ECON 520", "ECON 602"),
     ("ECON 510", "ECON 620"),
-    ("ECON 301", "ECON 610"), ("ECON 601", "ECON 630"), ("ECON 401", "ECON 640"),
+    ("ECON 301", "ECON 610"), ("ECON 601", "ECON 630"), ("ECON 401", "ECON 640"), ("ECON 301", "ECON 650"),
 
     ("NETS 201", "NETS 301"),
     ("NETS 301", "NETS 320"), ("NETS 310", "NETS 320"), ("NETS 301", "NETS 330"),
@@ -99,7 +101,7 @@ EDGES = [  # (src, dst) inside one department; always left to right
     ("NETS 301", "NETS 410"), ("NETS 510", "NETS 520"), ("NETS 320", "NETS 530"),
 
     ("AI 100", "AI 110"), ("AI 105", "AI 110"), ("AI 110", "AI 301"),
-    ("AI 301", "AI 310"), ("AI 301", "AI 520"),
+    ("AI 301", "AI 310"), ("AI 301", "AI 520"), ("AI 301", "AI 420"),
     ("AI 310", "AI 410"), ("AI 310", "AI 501"), ("AI 301", "AI 530"),
 
     ("DEV 100", "DEV 201"), ("DEV 201", "DEV 202"), ("DEV 201", "DEV 210"), ("DEV 202", "DEV 203"),
