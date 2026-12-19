@@ -105,7 +105,7 @@ Learning and DEV journey, 공부할 교재들과 부족했던 부분들을 과�
 
 > **원고가 필요하신가요?** 교재의 원고 저장소(노트북 · LaTeX · 그림 코드)는 비공개입니다. 강의나 스터디에 쓰고 싶으시면 <a href="mailto:voidmain443@gmail.com"><img src="https://img.shields.io/badge/Mail-%EC%B4%88%EB%8C%80_%EC%9A%94%EC%B2%AD-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="메일로 초대 요청"/></a> 으로 연락 주세요. 저장소에 협업자로 초대해 드립니다. 사이트는 누구나 읽을 수 있습니다.
 
-<h3><img src="https://img.shields.io/badge/MATH-%EC%88%98%ED%95%99-2f6f4f?style=flat-square" alt="MATH · 수학"/> &nbsp;수학 <sub>증명 수준의 기초. 나머지 셋이 그 위에 선다.</sub></h3>
+<h3><img src="https://img.shields.io/badge/MATH-%EC%88%98%ED%95%99-2f6f4f?style=flat-square" alt="MATH · 수학"/> &nbsp;수학 <sub>증명 수준의 기초. 경제학 · 네트워크 과학 · 인공지능이 그 위에 선다.</sub></h3>
 
 <p align="center"><a href="https://voidmain443.github.io/pre_math_lecture_jupyter/intro.html"><img src="img/cover-premath.svg" width="15%" alt="수학 재건"/></a> <a href="https://voidmain443.github.io/pre_book_of_proof/intro.html"><img src="img/cover-proof.svg" width="15%" alt="차근히 시작하는 증명법"/></a> <a href="https://voidmain443.github.io/Calculus_apostol_jupyterbook/"><img src="img/cover-calculus.svg" width="15%" alt="역사와 함께 커가는 미적분학"/></a> <a href="https://voidmain443.github.io/linear_algebra_gilbert/"><img src="img/cover-linalg.svg" width="15%" alt="선형대수 — 서술과 파이썬 구현"/></a> <a href="https://voidmain443.github.io/linear_algebra_foundation_book/"><img src="img/cover-linalg2.svg" width="15%" alt="선형대수학, 다시 그리고 깊게"/></a> <a href="https://voidmain443.github.io/mathematical_statistics/"><img src="img/cover-mathstat.svg" width="15%" alt="수리통계학 × 통계학의 역사"/></a></p>
 
@@ -139,7 +139,7 @@ Learning and DEV journey, 공부할 교재들과 부족했던 부분들을 과�
 
 <details><summary><sub>전체 계획 · planned volumes in NETS</sub></summary><br/><sub>NETS 310 통계물리 · NETS 320 랜덤그래프 · NETS 330 네트워크 동역학 · NETS 410 네트워크경제학 · NETS 510 복잡계 · NETS 520 경제물리학 · NETS 530 네트워크 추론</sub></details>
 
-<h3><img src="https://img.shields.io/badge/AI-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-8a5622?style=flat-square" alt="AI · 인공지능"/> &nbsp;인공지능 <sub>데이터 기초에서 그래프 신경망까지. 넷이 모이는 곳.</sub></h3>
+<h3><img src="https://img.shields.io/badge/AI-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-8a5622?style=flat-square" alt="AI · 인공지능"/> &nbsp;인공지능 <sub>데이터 기초에서 그래프 신경망까지. 수학 · 경제학 · 네트워크 과학이 모이는 곳.</sub></h3>
 
 <p align="center"><a href="https://voidmain443.github.io/building_database/"><img src="img/cover-builddb.svg" width="15%" alt="Oracle 을 파이썬으로 처음부터 만들며 이해하기"/></a> <a href="https://voidmain443.github.io/SQL_in_deep/"><img src="img/cover-sqltuner.svg" width="15%" alt="SQL_in_deep · 튜너의 1년"/></a></p>
 
