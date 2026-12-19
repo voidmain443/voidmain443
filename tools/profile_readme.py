@@ -116,10 +116,10 @@ TOOLS = [  # (label, message, color, logo, url, description)
 
 # ---------------------------------------------------------------- textbooks by department
 DEPT = {
-    "MATH": dict(ko="수학", color="2f6f4f", blurb="증명 수준의 기초. 나머지 셋이 그 위에 선다."),
+    "MATH": dict(ko="수학", color="2f6f4f", blurb="증명 수준의 기초. 경제학 · 네트워크 과학 · 인공지능이 그 위에 선다."),
     "ECON": dict(ko="경제학", color="1a4f7a", blurb="원론에서 계산경제학과 네트워크경제학까지."),
     "NETS": dict(ko="네트워크 과학", color="5f4b8b", blurb="네트워크의 통계물리와 수학. 제 연구가 있는 자리."),
-    "AI":   dict(ko="인공지능", color="8a5622", blurb="데이터 기초에서 그래프 신경망까지. 넷이 모이는 곳."),
+    "AI":   dict(ko="인공지능", color="8a5622", blurb="데이터 기초에서 그래프 신경망까지. 수학 · 경제학 · 네트워크 과학이 모이는 곳."),
     "DEV":  dict(ko="소프트웨어", color="1b7f79", blurb="만들고, 측정하고, 일부러 깨뜨려 보는 공학."),
 }
 # status: pub | wip | plan.  url None = private, no site yet.  shot/cover = file stems under img/.
