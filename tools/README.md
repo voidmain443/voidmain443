@@ -46,9 +46,31 @@ table. Nothing else needs touching.
 
 ## Editing the covers
 
-`covers.py` holds one dict per volume in `BOOKS` and one drawing function per cover. A new
-volume needs a `BOOKS` entry and a `fig_*` function that draws inside `x:[60,400]`,
-`y:[196,430]` in white strokes. Department colour comes from `DEPT[...]`.
+The covers are one numbered series on a 460×620 canvas: field name, Korean title, English
+line, one figure with its caption, and a band in the department ink with the course code. The
+grid is the block of constants at the top of `covers.py`, and every volume uses it unchanged.
+
+**A new volume** needs three things:
+
+1. Its row in `BOOKS` in `profile_readme.py`, with `cover="<key>"`. The course code, the title
+   and the status are read from there; `status="wip"` prints 집필 중 in the band.
+2. A row in `BOOKS` in `covers.py`: `key`, `ko` (the title, one string per line), `en`, `fig`
+   and, if the book has one, `note` for a series name or edition ("SQL_in_deep", "2판").
+3. A `fig_<key>(p)` function that draws with the `Pen` it is given and returns the caption.
+
+**Titles** are broken by hand, at the places a reader would pause, in at most four lines. Up
+to three lines are set at 63 units and four at 54; nothing goes below 48, which is 13 px at the
+127 px the README shows. The build stops if a line is wider than the measure, or if the lines
+and the note together no longer spell the title in `profile_readme.py`.
+
+**The figure box** is `x:[34, 426]`, `y:[340, 428]` (`L`, `R`, `FIG_TOP`, `FIG_BASE`). `Pen`
+draws in the department ink only; use opacity for a second tone and keep the main strokes at 2
+units or more, since one unit is about a quarter of a pixel in the README. A figure shows
+something exact from that book: assert the mathematics in the function, name the source of any
+data in its docstring, and say so in the caption if it is a schematic or a simulation.
+
+The build also stops if one cover passes 55 KB or the set passes 750 KB. After changing
+`svgtext.py`, run `curriculum.py` too and check that the map did not change.
 
 ## Why the SVGs are large
 
@@ -56,10 +78,14 @@ Every glyph is flattened to a path, so the files carry no font reference and ren
 whether or not the reader has a Korean font installed — including inside GitHub's image
 sandbox, which strips `<style>` and blocks `@font-face`. The cost is that a repeated
 character is a repeated outline: the map is about 700 KB raw and about 215 KB over the wire,
-and each cover about 29 KB raw. Changing a title changes the paths, so always regenerate
+and each cover 28 to 52 KB raw. Changing a title changes the paths, so always regenerate
 rather than hand-editing an SVG.
 
 ## Fonts
+
+The covers set titles in Noto Serif KR and small type in Noto Sans KR. They read a variable
+font glyph by glyph at the weight they need (`svgtext.live`) rather than instancing all of it,
+so a rebuild takes about a second. The rest of this section is about the map.
 
 `svgtext.py` resolves Noto Sans KR and DejaVu Sans Mono, falling back to Apple SD Gothic Neo
 / Menlo on macOS and Malgun Gothic / Consolas on Windows. Different fonts change metrics, so

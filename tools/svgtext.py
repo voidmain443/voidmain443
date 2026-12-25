@@ -12,6 +12,7 @@ uninstanced variable font would silently render every run hairline.
 """
 
 import os
+import re
 import glob as _glob
 
 from fontTools.ttLib import TTFont, TTCollection
@@ -93,6 +94,28 @@ def _mono_candidates(weight):
     return out
 
 
+def _serif_candidates(weight):
+    names = {600: ("SemiBold", "Bold")}.get(weight, (_KO_NAMED.get(weight, "Regular"),))
+    out = []
+    for name in names:
+        out += [("static", f"/usr/share/fonts/**/NotoSerifCJK*-{name}.ttc"),
+                ("static", f"/usr/share/fonts/**/NotoSerifKR-{name}.*"),
+                ("static", f"~/Library/Fonts/NotoSerifKR-{name}.*")]
+    return out + [("var", "/usr/share/fonts/**/NotoSerifKR[-_]VF.ttf"),
+                  ("var", "~/Library/Fonts/NotoSerifKR[-_]VF.ttf"),
+                  ("var", "C:/Windows/Fonts/NotoSerifKR-VF.ttf")]
+
+
+def live(spec):
+    """The same face read glyph by glyph. For short runs of text; the map keeps full instances."""
+    return (*spec, "live")
+
+
+def noto_serif(weight):
+    """Noto Serif KR at `weight`. Only the covers use it, so it is looked up on demand."""
+    return _resolve(_serif_candidates(weight), weight, prefer_korean=True)
+
+
 def _resolve(candidates, weight, prefer_korean=False):
     for kind, pattern in candidates:
         hit = _first(pattern, prefer_korean=prefer_korean)
@@ -131,7 +154,10 @@ class Face:
     _open = {}
 
     def __init__(self, spec):
-        path, num, weight = spec
+        path, num, weight, *mode = spec
+        if mode and weight is not None:
+            self._open_live(path, num, weight)
+            return
         key = (path, num, weight)
         if key not in Face._open:
             lazy = weight is None
@@ -146,6 +172,17 @@ class Face:
         self.gs = self.f.getGlyphSet()
         self.upem = self.f["head"].unitsPerEm
         self.hmtx = self.f["hmtx"]
+
+    def _open_live(self, path, num, weight):
+        """Interpolate glyphs one by one instead of instancing the whole font (seconds faster)."""
+        key = (path, num)
+        if key not in Face._open:
+            Face._open[key] = TTFont(path, fontNumber=num, lazy=True)
+        self.f = Face._open[key]
+        self.cmap = self.f.getBestCmap()
+        self.gs = self.f.getGlyphSet(location={"wght": weight})
+        self.upem = self.f["head"].unitsPerEm
+        self.advance = lambda ch, size: self.gs[self.gname(ch) or self.cmap.get(0x20)].width * size / self.upem
 
     def gname(self, ch):
         return self.cmap.get(ord(ch))
@@ -201,3 +238,43 @@ class Sheet:
     def defs_block(self):
         # kept for call-site compatibility; nothing to emit any more
         return ""
+
+
+def _short(v):
+    """Tenths of a unit -> the shortest decimal SVG accepts."""
+    s = _ntos(v / 10)
+    return s.replace("0.", ".", 1) if s.startswith(("0.", "-0.")) else s
+
+
+def compact(fragment):
+    """Rewrite the glyph paths of a text run with relative coordinates, a third smaller.
+
+    Works on tenths of a unit in integers, so nothing drifts. Understands exactly the
+    commands SVGPathPen emits for TrueType outlines and refuses anything else.
+    """
+    def one(m):
+        assert not re.search(r"[^MLHVQZ\d\s.,-]", m.group(1)), "unexpected path command"
+        out, x, y, sx, sy = [], 0, 0, 0, 0
+        for cmd, args in re.findall(r"([MLHVQZ])([^MLHVQZ]*)", m.group(1)):
+            v = [round(float(a) * 10) for a in re.findall(r"-?\d*\.?\d+", args)]
+            if cmd == "Z":
+                out.append("z")
+                x, y = sx, sy
+                continue
+            if cmd == "H":
+                rel, x = [v[0] - x], v[0]
+            elif cmd == "V":
+                rel, y = [v[0] - y], v[0]
+            else:
+                step, rel = 4 if cmd == "Q" else 2, []
+                for i in range(0, len(v), step):
+                    rel += [a - (y if j % 2 else x) for j, a in enumerate(v[i:i + step])]
+                    x, y = v[i + step - 2:i + step]
+                if cmd == "M":
+                    sx, sy = v[:2]          # later pairs of an M are implicit linetos
+            body = ""
+            for a in map(_short, rel):
+                body += a if not body or a[0] == "-" else " " + a
+            out.append(cmd.lower() + body)
+        return ' d="' + "".join(out) + '"'
+    return re.sub(r' d="([^"]*)"', one, fragment)
