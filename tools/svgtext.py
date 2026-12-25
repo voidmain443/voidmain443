@@ -111,6 +111,31 @@ def live(spec):
     return (*spec, "live")
 
 
+FONT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")   # fonts.py fills it
+
+
+def _site_face(filename, weight):
+    """A face www.voidmain443.com uses. Only the covers need these, so they resolve on demand."""
+    places = [os.path.join(FONT_DIR, filename), f"~/Library/Fonts/{filename}", f"C:/Windows/Fonts/{filename}",
+              os.path.join(os.environ.get("LOCALAPPDATA", "~"), "Microsoft/Windows/Fonts", filename),
+              f"~/.local/share/fonts/**/{filename}", f"/usr/share/fonts/**/{filename}"]
+    for pattern in places:
+        hit = _first(pattern)
+        if hit:
+            return (hit[0], hit[1], weight)
+    raise FileNotFoundError(f"{filename} is not installed; run python fonts.py")
+
+
+def pretendard(weight):
+    """Pretendard Variable, the site's sans, at `weight` (45 to 930)."""
+    return _site_face("PretendardVariable.ttf", weight)
+
+
+def jetbrains_mono(weight):
+    """JetBrains Mono, the site's mono, at `weight` (100 to 800). Latin only, no Hangul."""
+    return _site_face("JetBrainsMono-VF.ttf", weight)
+
+
 def noto_serif(weight):
     """Noto Serif KR at `weight`. Only the covers use it, so it is looked up on demand."""
     return _resolve(_serif_candidates(weight), weight, prefer_korean=True)
