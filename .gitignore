@@ -6,3 +6,6 @@ __pycache__/
 
 # generated README drafts and the local preview
 drafts/
+
+# faces fetched by tools/fonts.py (pinned, OFL); not redistributed here
+tools/fonts/

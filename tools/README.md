@@ -6,6 +6,7 @@ Editing the course table and re-running the scripts is the whole workflow.
 ```bash
 pip install fonttools
 cd tools
+python fonts.py          # once: the covers' two faces, pinned, into tools/fonts/
 python curriculum.py     # -> ../img/curriculum-light.svg, ../img/curriculum-dark.svg
 python covers.py         # -> ../img/cover-*.svg
 ```
@@ -46,28 +47,34 @@ table. Nothing else needs touching.
 
 ## Editing the covers
 
-The covers are one numbered series on a 460×620 canvas: field name, Korean title, English
-line, one figure with its caption, and a band in the department ink with the course code. The
-grid is the block of constants at the top of `covers.py`, and every volume uses it unchanged.
+The covers wear the clothes of www.voidmain443.com: the site's light page (`#eceef1`), the title
+in Pretendard ExtraBold, small labels in JetBrains Mono, and a line drawing in the site's own
+vocabulary — hairlines, dashed construction lines, round nodes and boxed tags — of one exact
+thing from the book. The head reads `MATH 101 —— 수학` the way the site heads a section, and the
+foot carries the site's 2 × 2 mark. The title sits at the top; the drawing takes the room the
+title leaves, from just under the English line (never above y = 300) down to y = 556.
 
 **A new volume** needs three things:
 
 1. Its row in `BOOKS` in `profile_readme.py`, with `cover="<key>"`. The course code, the title
-   and the status are read from there; `status="wip"` prints 집필 중 in the band.
+   and the status are read from there; `status="wip"` puts a 집필 중 tag at the head.
 2. A row in `BOOKS` in `covers.py`: `key`, `ko` (the title, one string per line), `en`, `fig`
    and, if the book has one, `note` for a series name or edition ("SQL_in_deep", "2판").
-3. A `fig_<key>(p)` function that draws with the `Pen` it is given and returns the caption.
+3. A `fig_<key>(cv, box)` function that draws inside `box = (x0, y0, x1, y1)` with the cover's
+   `Cv` (`path`, `rect`, `dot`, `arrow`, `hatch`, `chip`, `text`).
 
 **Titles** are broken by hand, at the places a reader would pause, in at most four lines. Up
-to three lines are set at 63 units and four at 54; nothing goes below 48, which is 13 px at the
+to three lines are set at 66 units and four at 54; nothing goes below 48, which is 13 px at the
 127 px the README shows. The build stops if a line is wider than the measure, or if the lines
-and the note together no longer spell the title in `profile_readme.py`.
+and the note together no longer spell the title in `profile_readme.py` — so a retitled book
+needs its `ko` lines changed here too.
 
-**The figure box** is `x:[34, 426]`, `y:[340, 428]` (`L`, `R`, `FIG_TOP`, `FIG_BASE`). `Pen`
-draws in the department ink only; use opacity for a second tone and keep the main strokes at 2
-units or more, since one unit is about a quarter of a pixel in the README. A figure shows
-something exact from that book: assert the mathematics in the function, name the source of any
-data in its docstring, and say so in the caption if it is a schematic or a simulation.
+**Drawings** use the site's inks only (`INK`, `INK2`, `INK3`, `RULE` on `PAPER`), no colour.
+Keep the strokes that carry the idea at 2 units or more, since one unit is about a quarter of
+a pixel in the README; hairlines and tags are texture at that size, and that is fine. A drawing
+shows something exact from that book: assert the mathematics in the function, name the source
+of any data in its docstring, check a number against the book's site before using it, and tag
+a schematic `모식도`.
 
 The build also stops if one cover passes 55 KB or the set passes 750 KB. After changing
 `svgtext.py`, run `curriculum.py` too and check that the map did not change.
@@ -78,14 +85,18 @@ Every glyph is flattened to a path, so the files carry no font reference and ren
 whether or not the reader has a Korean font installed — including inside GitHub's image
 sandbox, which strips `<style>` and blocks `@font-face`. The cost is that a repeated
 character is a repeated outline: the map is about 700 KB raw and about 215 KB over the wire,
-and each cover 28 to 52 KB raw. Changing a title changes the paths, so always regenerate
+and each cover 20 to 35 KB raw. Changing a title changes the paths, so always regenerate
 rather than hand-editing an SVG.
 
 ## Fonts
 
-The covers set titles in Noto Serif KR and small type in Noto Sans KR. They read a variable
-font glyph by glyph at the weight they need (`svgtext.live`) rather than instancing all of it,
-so a rebuild takes about a second. The rest of this section is about the map.
+The covers use the site's faces: Pretendard Variable for Korean and Latin text and JetBrains
+Mono for labels (it has no Hangul, so Korean tags fall back to Pretendard), plus Noto Serif KR
+for the equation on ECON 510. Both site faces are under the SIL Open Font License; `fonts.py`
+fetches pinned versions (Pretendard 1.3.9, JetBrains Mono 2.304) and checks their SHA-256, and
+`svgtext.py` also finds them if they are installed system-wide. The covers read a variable font
+glyph by glyph at the weight they need (`svgtext.live`) rather than instancing all of it, so a
+rebuild takes about a second. The rest of this section is about the map.
 
 `svgtext.py` resolves Noto Sans KR and DejaVu Sans Mono, falling back to Apple SD Gothic Neo
 / Menlo on macOS and Malgun Gothic / Consolas on Windows. Different fonts change metrics, so
